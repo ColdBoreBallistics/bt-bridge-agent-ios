@@ -1,8 +1,8 @@
-# ble-bridge-ios
+# bt-bridge-agent-ios
 
-iOS BLE bridge app for the BLE Bridge test harness. The functional equivalent of
-[ble-bridge-android](https://github.com/ColdBoreBallistics/ble-bridge-android) —
-connects to [ble-bridge-server](https://github.com/ColdBoreBallistics/ble-bridge-server)
+iOS BT bridge app for the BT Bridge test harness. The functional equivalent of
+[bt-bridge-agent-android](https://github.com/ColdBoreBallistics/bt-bridge-agent-android) —
+connects to [bt-bridge-broker](https://github.com/ColdBoreBallistics/bt-bridge-broker)
 over TCP and executes BLE operations on demand.
 
 **Status: Not yet implemented.** This repo is a documented placeholder. Implementation
@@ -14,8 +14,8 @@ developer needs to build it — no prior context from the Android implementation
 ## Protocol
 
 The wire protocol is identical to the Android implementation.
-See [PROTOCOL.md](https://github.com/ColdBoreBallistics/ble-bridge-server/blob/main/PROTOCOL.md)
-in `ble-bridge-server` — that is the authoritative specification.
+See [PROTOCOL.md](https://github.com/ColdBoreBallistics/bt-bridge-broker/blob/main/PROTOCOL.md)
+in `bt-bridge-broker` — that is the authoritative specification.
 
 Key points:
 - TCP client: iOS app connects **outward** to the desktop server (not the other way around)
@@ -31,14 +31,14 @@ Key points:
 - iOS 16 or later
 - Xcode 15 or later
 - Physical iPhone or iPad (CoreBluetooth does not work in the iOS Simulator for real BLE)
-- The desktop running `ble-bridge-server` must be on the same local network
+- The desktop running `bt-bridge-broker` must be on the same local network
 
 ---
 
 ## iOS Implementation Guide
 
 This section documents everything a developer needs to implement the iOS app from scratch,
-following the same architecture as `ble-bridge-android`.
+following the same architecture as `bt-bridge-agent-android`.
 
 ### Frameworks
 
@@ -54,10 +54,10 @@ following the same architecture as `ble-bridge-android`.
 
 ```xml
 <key>NSBluetoothAlwaysUsageDescription</key>
-<string>BLE Bridge uses Bluetooth to connect to BLE devices for testing.</string>
+<string>BT Bridge uses Bluetooth to connect to BLE devices for testing.</string>
 
 <key>NSLocalNetworkUsageDescription</key>
-<string>BLE Bridge connects to the desktop test server over your local network.</string>
+<string>BT Bridge connects to the desktop test server over your local network.</string>
 ```
 
 ### BLE: Important iOS Differences from Android
@@ -190,7 +190,7 @@ func buildScanResult(address: String, name: String?, rssi: Int) -> String {
     return "{\"event\":\"scan_result\",\"address\":\"\(address)\",\"name\":\(nameJson),\"rssi\":\(rssi),\"ts\":\(nowMs())}"
 }
 
-// ... same pattern for all other event builders (see ble-bridge-android/Protocol.kt for reference)
+// ... same pattern for all other event builders (see bt-bridge-agent-android/Protocol.kt for reference)
 
 func nowMs() -> Int64 { Int64(Date().timeIntervalSince1970 * 1000) }
 
@@ -219,5 +219,5 @@ extension String {
 
 | Repo | Description |
 |---|---|
-| [ble-bridge-server](https://github.com/ColdBoreBallistics/ble-bridge-server) | Desktop TCP server + test scripts (authoritative protocol spec) |
-| [ble-bridge-android](https://github.com/ColdBoreBallistics/ble-bridge-android) | Android implementation (reference for protocol message builders) |
+| [bt-bridge-broker](https://github.com/ColdBoreBallistics/bt-bridge-broker) | Desktop TCP server + test scripts (authoritative protocol spec) |
+| [bt-bridge-agent-android](https://github.com/ColdBoreBallistics/bt-bridge-agent-android) | Android implementation (reference for protocol message builders) |
