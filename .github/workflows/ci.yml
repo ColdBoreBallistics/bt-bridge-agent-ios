@@ -1,0 +1,45 @@
+name: CI
+
+# Builds and tests the iOS app. While no Xcode project / Swift package exists yet, the
+# job passes with a notice — so `main` stays green and the first code PR isn't blocked.
+# Once a project or Package.swift lands, this builds and runs the test suite.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Detect project
+        id: detect
+        run: |
+          if ls *.xcodeproj *.xcworkspace >/dev/null 2>&1; then
+            echo "kind=xcode" >> "$GITHUB_OUTPUT"
+          elif [ -f Package.swift ]; then
+            echo "kind=spm" >> "$GITHUB_OUTPUT"
+          else
+            echo "kind=none" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: No project yet
+        if: steps.detect.outputs.kind == 'none'
+        run: echo "No Xcode project or Package.swift yet — nothing to build. CI passes as a placeholder."
+
+      - name: Build & test (Swift Package)
+        if: steps.detect.outputs.kind == 'spm'
+        run: swift build && swift test
+
+      - name: Build & test (Xcode project)
+        if: steps.detect.outputs.kind == 'xcode'
+        run: |
+          # Adjust the scheme/destination once the project exists.
+          SCHEME="$(xcodebuild -list -json | python3 -c 'import sys,json; print(json.load(sys.stdin).get("project",{}).get("schemes",["BTBridge"])[0])')"
+          xcodebuild -scheme "$SCHEME" \
+            -destination 'platform=iOS Simulator,name=iPhone 15' \
+            build test

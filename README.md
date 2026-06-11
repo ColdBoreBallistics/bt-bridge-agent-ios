@@ -19,7 +19,7 @@ in `bt-bridge-broker` — that is the authoritative specification.
 
 Key points:
 - TCP client: iOS app connects **outward** to the desktop server (not the other way around)
-- Default port: `9876`
+- Default port: `2653`
 - Framing: newline-delimited JSON (`\n` terminated, UTF-8)
 - Byte arrays: lowercase hex strings (no `0x` prefix)
 - Timestamps: Unix epoch milliseconds

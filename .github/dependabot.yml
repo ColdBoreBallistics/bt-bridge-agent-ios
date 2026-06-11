@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # GitHub Actions used by CI and release workflows.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  # Swift Package Manager dependencies. Activates once a Package.swift exists at the
+  # repo root (Dependabot ignores this entry until then). Uncomment / keep as-is.
+  - package-ecosystem: swift
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
