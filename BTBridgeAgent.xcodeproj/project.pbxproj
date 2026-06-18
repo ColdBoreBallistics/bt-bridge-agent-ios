@@ -10,21 +10,33 @@
 		041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */; };
 		4D6991B88879EE078DB7237C /* TcpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CFE37EE0160E4EFA30490D7 /* TcpClient.swift */; };
 		51C2CB3A30C08E07DA41824C /* BTBridgeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 568E01085AB76AE933AA262F /* BTBridgeCore */; };
+		65EEF5815449F566599DB3C1 /* QuestionStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43855E6A439EC126AA001483 /* QuestionStack.swift */; };
+		7763952C9B2E3EEE789FBB3D /* TemplateDisplayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */; };
+		7D3B14A82D195C98866E9B55 /* EventLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7645004EBDBE59134524D26 /* EventLogView.swift */; };
+		999DF9D0147B529C334347D6 /* ScanPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */; };
 		A7F94E1D1EE9B2653BF2E3C0 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CBFFE7CDC99624EDAACF9B8 /* Prefs.swift */; };
 		C67DFBC78C91295E171159F7 /* BleCentral.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7410F5ACB55BDF648F98D9CA /* BleCentral.swift */; };
 		CB0EB55407C5C388EA70E87A /* AgentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39BB199DA783D8B7B36618CA /* AgentViewModel.swift */; };
+		D4F02EF17BD0C884BE19559D /* ServerPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F50EB245B044710BA32466 /* ServerPanel.swift */; };
+		DEB02801669B5817176E7638 /* StatusRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C3ECE288C5F070892F64045 /* StatusRow.swift */; };
 		FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C78B36EF360A837DE0A26EC /* MainView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0C3ECE288C5F070892F64045 /* StatusRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusRow.swift; sourceTree = "<group>"; };
+		1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanPanel.swift; sourceTree = "<group>"; };
 		39BB199DA783D8B7B36618CA /* AgentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentViewModel.swift; sourceTree = "<group>"; };
+		43855E6A439EC126AA001483 /* QuestionStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionStack.swift; sourceTree = "<group>"; };
 		7410F5ACB55BDF648F98D9CA /* BleCentral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleCentral.swift; sourceTree = "<group>"; };
 		7CFE37EE0160E4EFA30490D7 /* TcpClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TcpClient.swift; sourceTree = "<group>"; };
 		7D0057C1F274ED300C34285A /* ios-agent-full-parity */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "ios-agent-full-parity"; path = .; sourceTree = SOURCE_ROOT; };
 		8C78B36EF360A837DE0A26EC /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateDisplayPanel.swift; sourceTree = "<group>"; };
+		98F50EB245B044710BA32466 /* ServerPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPanel.swift; sourceTree = "<group>"; };
 		9CBFFE7CDC99624EDAACF9B8 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
 		B7FB1CE35497D12C1D545B00 /* BTBridgeAgent.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BTBridgeAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C541D356CDBAD9BA34A59A51 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E7645004EBDBE59134524D26 /* EventLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLogView.swift; sourceTree = "<group>"; };
 		E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BTBridgeAgentApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -43,7 +55,13 @@
 		1893F0455DBDFD1C99B4B90D /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				E7645004EBDBE59134524D26 /* EventLogView.swift */,
 				8C78B36EF360A837DE0A26EC /* MainView.swift */,
+				43855E6A439EC126AA001483 /* QuestionStack.swift */,
+				1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */,
+				98F50EB245B044710BA32466 /* ServerPanel.swift */,
+				0C3ECE288C5F070892F64045 /* StatusRow.swift */,
+				93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -150,9 +168,15 @@
 				CB0EB55407C5C388EA70E87A /* AgentViewModel.swift in Sources */,
 				041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */,
 				C67DFBC78C91295E171159F7 /* BleCentral.swift in Sources */,
+				7D3B14A82D195C98866E9B55 /* EventLogView.swift in Sources */,
 				FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */,
 				A7F94E1D1EE9B2653BF2E3C0 /* Prefs.swift in Sources */,
+				65EEF5815449F566599DB3C1 /* QuestionStack.swift in Sources */,
+				999DF9D0147B529C334347D6 /* ScanPanel.swift in Sources */,
+				D4F02EF17BD0C884BE19559D /* ServerPanel.swift in Sources */,
+				DEB02801669B5817176E7638 /* StatusRow.swift in Sources */,
 				4D6991B88879EE078DB7237C /* TcpClient.swift in Sources */,
+				7763952C9B2E3EEE789FBB3D /* TemplateDisplayPanel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
