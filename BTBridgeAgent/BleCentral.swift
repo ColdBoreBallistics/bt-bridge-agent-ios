@@ -249,6 +249,8 @@ extension BleCentral: CBCentralManagerDelegate {
                                     error: Error?) {
         let id = peripheral.identifier.uuidString.lowercased()
         Task { @MainActor in
+            self.pendingReadReqId.removeAll()
+            self.pendingWriteReqId.removeAll()
             self.onEvent?(AgentEvent.disconnected(address: id,
                 code: (error as NSError?)?.code ?? 1))
         }
@@ -260,6 +262,8 @@ extension BleCentral: CBCentralManagerDelegate {
         let id = peripheral.identifier.uuidString.lowercased()
         let code = (error == nil) ? 0 : ((error as NSError?)?.code ?? 1)
         Task { @MainActor in
+            self.pendingReadReqId.removeAll()
+            self.pendingWriteReqId.removeAll()
             self.onEvent?(AgentEvent.disconnected(address: id, code: code))
         }
     }

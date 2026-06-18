@@ -231,6 +231,8 @@ final class AgentViewModel: ObservableObject {
             default:
                 break
             }
+        } else {
+            addLog("unparseable BLE event: \(json)")
         }
         forwardToServer(json)
     }
