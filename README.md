@@ -5,9 +5,13 @@ iOS BT bridge app for the BT Bridge test harness. The functional equivalent of
 connects to [bt-bridge-broker](https://github.com/ColdBoreBallistics/bt-bridge-broker)
 over TCP and executes BLE operations on demand.
 
-**Status: Not yet implemented.** This repo is a documented placeholder. Implementation
-begins when iOS ScopeDOPE development starts. This document captures everything an iOS
-developer needs to build it — no prior context from the Android implementation is required.
+**Status: Implemented.** The BTBridgeCore Swift package (wire protocol, BLE operations,
+template display runtime) is fully implemented and passes 62 unit tests. The BTBridgeAgent
+Xcode app — TcpClient (Network.framework), BleCentral (CoreBluetooth), AgentViewModel, and
+SwiftUI views — builds clean under Swift 6 strict concurrency. On-device BLE verification
+against real hardware requires a physical device (CoreBluetooth has no Simulator BLE support)
+and has not yet been performed. The implementation guide below remains useful reference
+material for contributors.
 
 ---
 
@@ -26,7 +30,7 @@ Key points:
 
 ---
 
-## Requirements (when implemented)
+## Requirements
 
 - iOS 16 or later
 - Xcode 15 or later
