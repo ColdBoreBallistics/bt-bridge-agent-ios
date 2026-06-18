@@ -9,12 +9,14 @@
 /* Begin PBXBuildFile section */
 		041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */; };
 		51C2CB3A30C08E07DA41824C /* BTBridgeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 568E01085AB76AE933AA262F /* BTBridgeCore */; };
+		B2C3D4E5F6A7B8C9D0E1F2A3 /* TcpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E1F2 /* TcpClient.swift */; };
 		FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C78B36EF360A837DE0A26EC /* MainView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		7D0057C1F274ED300C34285A /* ios-agent-full-parity */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "ios-agent-full-parity"; path = .; sourceTree = SOURCE_ROOT; };
 		8C78B36EF360A837DE0A26EC /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* TcpClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TcpClient.swift; sourceTree = "<group>"; };
 		B7FB1CE35497D12C1D545B00 /* BTBridgeAgent.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BTBridgeAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C541D356CDBAD9BA34A59A51 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BTBridgeAgentApp.swift; sourceTree = "<group>"; };
@@ -69,6 +71,7 @@
 			isa = PBXGroup;
 			children = (
 				E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */,
+				A1B2C3D4E5F6A7B8C9D0E1F2 /* TcpClient.swift */,
 				C541D356CDBAD9BA34A59A51 /* Info.plist */,
 				1893F0455DBDFD1C99B4B90D /* Views */,
 			);
@@ -136,6 +139,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */,
+				B2C3D4E5F6A7B8C9D0E1F2A3 /* TcpClient.swift in Sources */,
 				FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
