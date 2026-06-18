@@ -1,0 +1,383 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */; };
+		4D6991B88879EE078DB7237C /* TcpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CFE37EE0160E4EFA30490D7 /* TcpClient.swift */; };
+		51C2CB3A30C08E07DA41824C /* BTBridgeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 568E01085AB76AE933AA262F /* BTBridgeCore */; };
+		65EEF5815449F566599DB3C1 /* QuestionStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43855E6A439EC126AA001483 /* QuestionStack.swift */; };
+		7763952C9B2E3EEE789FBB3D /* TemplateDisplayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */; };
+		7D3B14A82D195C98866E9B55 /* EventLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7645004EBDBE59134524D26 /* EventLogView.swift */; };
+		999DF9D0147B529C334347D6 /* ScanPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */; };
+		A7F94E1D1EE9B2653BF2E3C0 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CBFFE7CDC99624EDAACF9B8 /* Prefs.swift */; };
+		C67DFBC78C91295E171159F7 /* BleCentral.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7410F5ACB55BDF648F98D9CA /* BleCentral.swift */; };
+		CB0EB55407C5C388EA70E87A /* AgentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39BB199DA783D8B7B36618CA /* AgentViewModel.swift */; };
+		D4F02EF17BD0C884BE19559D /* ServerPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F50EB245B044710BA32466 /* ServerPanel.swift */; };
+		DEB02801669B5817176E7638 /* StatusRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C3ECE288C5F070892F64045 /* StatusRow.swift */; };
+		FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C78B36EF360A837DE0A26EC /* MainView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C3ECE288C5F070892F64045 /* StatusRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusRow.swift; sourceTree = "<group>"; };
+		1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanPanel.swift; sourceTree = "<group>"; };
+		39BB199DA783D8B7B36618CA /* AgentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentViewModel.swift; sourceTree = "<group>"; };
+		43855E6A439EC126AA001483 /* QuestionStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionStack.swift; sourceTree = "<group>"; };
+		7410F5ACB55BDF648F98D9CA /* BleCentral.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleCentral.swift; sourceTree = "<group>"; };
+		7CFE37EE0160E4EFA30490D7 /* TcpClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TcpClient.swift; sourceTree = "<group>"; };
+		7D0057C1F274ED300C34285A /* ios-agent-full-parity */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "ios-agent-full-parity"; path = .; sourceTree = SOURCE_ROOT; };
+		8C78B36EF360A837DE0A26EC /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateDisplayPanel.swift; sourceTree = "<group>"; };
+		98F50EB245B044710BA32466 /* ServerPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPanel.swift; sourceTree = "<group>"; };
+		9CBFFE7CDC99624EDAACF9B8 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
+		B7FB1CE35497D12C1D545B00 /* BTBridgeAgent.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BTBridgeAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C541D356CDBAD9BA34A59A51 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E7645004EBDBE59134524D26 /* EventLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLogView.swift; sourceTree = "<group>"; };
+		E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BTBridgeAgentApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B43C83CCFAC710621FB5D859 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51C2CB3A30C08E07DA41824C /* BTBridgeCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1893F0455DBDFD1C99B4B90D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E7645004EBDBE59134524D26 /* EventLogView.swift */,
+				8C78B36EF360A837DE0A26EC /* MainView.swift */,
+				43855E6A439EC126AA001483 /* QuestionStack.swift */,
+				1BCEBAEC4E885CB755402DD1 /* ScanPanel.swift */,
+				98F50EB245B044710BA32466 /* ServerPanel.swift */,
+				0C3ECE288C5F070892F64045 /* StatusRow.swift */,
+				93911814064E44D65757A5C6 /* TemplateDisplayPanel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		358B1BE77EB8B3B77D4D1328 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				7D0057C1F274ED300C34285A /* ios-agent-full-parity */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		875A4A1731F658138CC6C536 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B7FB1CE35497D12C1D545B00 /* BTBridgeAgent.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D715A4BCA088016486A22C38 = {
+			isa = PBXGroup;
+			children = (
+				F514C3E10E458EED8C409856 /* BTBridgeAgent */,
+				358B1BE77EB8B3B77D4D1328 /* Packages */,
+				875A4A1731F658138CC6C536 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F514C3E10E458EED8C409856 /* BTBridgeAgent */ = {
+			isa = PBXGroup;
+			children = (
+				39BB199DA783D8B7B36618CA /* AgentViewModel.swift */,
+				7410F5ACB55BDF648F98D9CA /* BleCentral.swift */,
+				E9DE84C1C85C67E851793011 /* BTBridgeAgentApp.swift */,
+				C541D356CDBAD9BA34A59A51 /* Info.plist */,
+				9CBFFE7CDC99624EDAACF9B8 /* Prefs.swift */,
+				7CFE37EE0160E4EFA30490D7 /* TcpClient.swift */,
+				1893F0455DBDFD1C99B4B90D /* Views */,
+			);
+			path = BTBridgeAgent;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BAE5C4EE325E7C7BA03F92C /* BTBridgeAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 82FF585F122063D4C4C0BD20 /* Build configuration list for PBXNativeTarget "BTBridgeAgent" */;
+			buildPhases = (
+				51E107B49413BB6F8F5E4E80 /* Sources */,
+				B43C83CCFAC710621FB5D859 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BTBridgeAgent;
+			packageProductDependencies = (
+				568E01085AB76AE933AA262F /* BTBridgeCore */,
+			);
+			productName = BTBridgeAgent;
+			productReference = B7FB1CE35497D12C1D545B00 /* BTBridgeAgent.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7FEE40EE17532C003D632651 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 80BC96403AA5FD295B2729CC /* Build configuration list for PBXProject "BTBridgeAgent" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D715A4BCA088016486A22C38;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				940DC2EA88E331BF9F7BD546 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 875A4A1731F658138CC6C536 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BAE5C4EE325E7C7BA03F92C /* BTBridgeAgent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		51E107B49413BB6F8F5E4E80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB0EB55407C5C388EA70E87A /* AgentViewModel.swift in Sources */,
+				041E3D22E8D183BF1128B2E9 /* BTBridgeAgentApp.swift in Sources */,
+				C67DFBC78C91295E171159F7 /* BleCentral.swift in Sources */,
+				7D3B14A82D195C98866E9B55 /* EventLogView.swift in Sources */,
+				FDD9C114F45A780F145B3EC0 /* MainView.swift in Sources */,
+				A7F94E1D1EE9B2653BF2E3C0 /* Prefs.swift in Sources */,
+				65EEF5815449F566599DB3C1 /* QuestionStack.swift in Sources */,
+				999DF9D0147B529C334347D6 /* ScanPanel.swift in Sources */,
+				D4F02EF17BD0C884BE19559D /* ServerPanel.swift in Sources */,
+				DEB02801669B5817176E7638 /* StatusRow.swift in Sources */,
+				4D6991B88879EE078DB7237C /* TcpClient.swift in Sources */,
+				7763952C9B2E3EEE789FBB3D /* TemplateDisplayPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		58388C8BA6D183630F93FDD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BTBridgeAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coldboreballisticsllc.btbridge;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		760742C97E48D5CB87A1C855 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		79D318C5021AE8EC2C6D72A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BTBridgeAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coldboreballisticsllc.btbridge;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9D236AF8B2D2A2E35DDC86B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		80BC96403AA5FD295B2729CC /* Build configuration list for PBXProject "BTBridgeAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				760742C97E48D5CB87A1C855 /* Debug */,
+				9D236AF8B2D2A2E35DDC86B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		82FF585F122063D4C4C0BD20 /* Build configuration list for PBXNativeTarget "BTBridgeAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79D318C5021AE8EC2C6D72A5 /* Debug */,
+				58388C8BA6D183630F93FDD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		940DC2EA88E331BF9F7BD546 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		568E01085AB76AE933AA262F /* BTBridgeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BTBridgeCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7FEE40EE17532C003D632651 /* Project object */;
+}

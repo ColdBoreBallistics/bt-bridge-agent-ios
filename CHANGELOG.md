@@ -7,6 +7,14 @@ adheres to [Semantic Versioning](https://semver.org/) (see [`docs/VERSIONING.md`
 
 ## [Unreleased]
 
-- Repository scaffolding and FOSS governance in place; implementation not yet started. The iOS
-  agent is the functional equivalent of `bt-bridge-agent-android` and speaks the same wire protocol
-  (see the broker's `PROTOCOL.md`). The first released version will be recorded here.
+### Added
+
+- Full iOS implementation of the BT Bridge agent at parity with the Android agent. The
+  BTBridgeCore Swift package implements the wire protocol (newline-delimited JSON over TCP),
+  BLE central operations via CoreBluetooth (scan, connect, disconnect, service/characteristic
+  discovery, read, write, notifications), and the template display runtime. The BTBridgeAgent
+  Xcode app provides a SwiftUI interface over TcpClient (Network.framework NWConnection) and
+  BleCentral, wired through AgentViewModel. The core logic is covered by 62 unit tests; the
+  app builds clean under Swift 6 strict concurrency. On-device verification against real
+  hardware (physical BLE peripherals) is a remaining manual step, as CoreBluetooth is not
+  available in the iOS Simulator.

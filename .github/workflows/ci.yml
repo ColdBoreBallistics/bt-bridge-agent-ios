@@ -35,11 +35,18 @@ jobs:
         if: steps.detect.outputs.kind == 'spm'
         run: swift build && swift test
 
-      - name: Build & test (Xcode project)
+      - name: Test BTBridgeCore package (Xcode project)
+        if: steps.detect.outputs.kind == 'xcode'
+        run: swift test
+
+      - name: Build BTBridgeAgent app (Xcode project)
         if: steps.detect.outputs.kind == 'xcode'
         run: |
-          # Adjust the scheme/destination once the project exists.
-          SCHEME="$(xcodebuild -list -json | python3 -c 'import sys,json; print(json.load(sys.stdin).get("project",{}).get("schemes",["BTBridge"])[0])')"
-          xcodebuild -scheme "$SCHEME" \
-            -destination 'platform=iOS Simulator,name=iPhone 15' \
-            build test
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -project BTBridgeAgent.xcodeproj \
+            -scheme BTBridgeAgent \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            build \
+            CODE_SIGNING_ALLOWED=NO
