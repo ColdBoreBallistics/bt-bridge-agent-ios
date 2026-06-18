@@ -1,0 +1,31 @@
+name: BTBridgeAgent
+options:
+  bundleIdPrefix: com.coldboreballisticsllc
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    MARKETING_VERSION: "0.9.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+packages:
+  BTBridgeCore:
+    path: .
+targets:
+  BTBridgeAgent:
+    type: application
+    platform: iOS
+    sources: [BTBridgeAgent]
+    dependencies:
+      - package: BTBridgeCore
+    info:
+      path: BTBridgeAgent/Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: "BT Bridge uses Bluetooth to connect to BLE devices for testing."
+        NSLocalNetworkUsageDescription: "BT Bridge connects to the desktop test server over your local network."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.coldboreballisticsllc.btbridge
+        GENERATE_INFOPLIST_FILE: NO
